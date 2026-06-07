@@ -16,4 +16,4 @@ Aplikacja Android napisana w Java.
 
 ## Autor
 
-Imię Nazwisko
+Oskar Hebda
